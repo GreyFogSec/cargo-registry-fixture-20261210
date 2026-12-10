@@ -1,0 +1,4 @@
+{
+  "dl": "https://raw.githubusercontent.com/GreyFogSec/cargo-registry-fixture-20261210/main/crates/{crate}/{version}/{crate}-{version}.crate",
+  "auth-required": true
+}

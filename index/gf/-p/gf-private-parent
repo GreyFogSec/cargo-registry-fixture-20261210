@@ -1,0 +1,1 @@
+{"name":"gf-private-parent","vers":"1.0.0","deps":[{"name":"itoa","req":"^10","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":null,"package":null}],"cksum":"1b542cf25427778f1eb1548d89a1f108ecdd9e459aae8387bb285cd504521a70","features":{},"yanked":false}
